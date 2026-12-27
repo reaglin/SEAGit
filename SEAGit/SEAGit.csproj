@@ -63,4 +63,9 @@
     </None>
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- The splash screen, drawn by docs\program-splash\make_program_splash.py in the portfolio folder (Ron, 2026-12-27). -->
+    <EmbeddedResource Include="Images\splash.png" LogicalName="SEAGit.Images.splash.png" />
+  </ItemGroup>
+
 </Project>

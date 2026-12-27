@@ -92,6 +92,12 @@ SEAGit 1.0.6
 
 ---
 
+## Splash screen for the next release (Ron, 2026-12-27)
+
+| # | Task | State |
+|---|---|---|
+| S.1 | **Splash screen with the softwareplus.ai band**, at least 3 seconds; the rule and the picture are in the portfolio's `docs/PROGRAM-RULES.md` and `docs/program-splash/`.  | ⚠️ Built 2026-12-27 (`ProgramSplash.cs`), started and timed on the real program, all tests pass. **Ron: start it and look** |
+
 ## Open questions for Ron
 
 1. **(asked 2026-10-31) The privacy policy needs your wording.** `PRIVACY_POLICY.txt` (the one the Store listing and

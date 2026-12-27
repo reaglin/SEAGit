@@ -43,19 +43,24 @@ namespace SEAGit
                 ShowError("UI thread error", e.Exception);
             };
 
+            ProgramSplash? splash = null;
             try
             {
                 WriteCrashLog("Startup breadcrumb", null, "Main entered");
                 ApplicationConfiguration.Initialize();
 
                 WriteCrashLog("Startup breadcrumb", null, "Config initialized; creating MainForm");
+                // The softwareplus.ai splash, at least three seconds (Ron, 2026-12-27).
+                splash = ProgramSplash.Show("SEAGit.Images.splash.png");
                 var form = new MainForm();
 
                 WriteCrashLog("Startup breadcrumb", null, "MainForm created; entering message loop");
+                splash?.StayUntil(form);
                 Application.Run(form);
             }
             catch (Exception ex)
             {
+                splash?.Close();
                 WriteCrashLog("SEAGit startup failed", ex);
                 ShowError("Startup error", ex);
             }
